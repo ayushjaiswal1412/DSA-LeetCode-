@@ -24,6 +24,7 @@
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,11 +46,13 @@
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 ## Number Theory
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -62,4 +65,8 @@
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
+## Primality Test
+|  |
+| ------- |
+| [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 <!---LeetCode Topics End-->
