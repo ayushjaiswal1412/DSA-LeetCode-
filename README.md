@@ -25,12 +25,14 @@
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 ## Hash Table
 |  |
 | ------- |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
+| [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
 ## Trie
 |  |
@@ -76,4 +78,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
