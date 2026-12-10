@@ -21,6 +21,7 @@
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -87,6 +88,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Matrix
