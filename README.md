@@ -23,6 +23,7 @@
 | ------- |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
@@ -82,4 +83,8 @@
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
 <!---LeetCode Topics End-->
