@@ -24,6 +24,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
+| [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -89,10 +90,15 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Matrix
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Sorting
+|  |
+| ------- |
+| [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
 <!---LeetCode Topics End-->
