@@ -101,4 +101,20 @@
 |  |
 | ------- |
 | [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
+## Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
