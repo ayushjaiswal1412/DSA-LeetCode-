@@ -17,6 +17,7 @@
 | [0032-longest-valid-parentheses](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0032-longest-valid-parentheses) |
 | [0072-edit-distance](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Greedy
@@ -30,6 +31,7 @@
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
