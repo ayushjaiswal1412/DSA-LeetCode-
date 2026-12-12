@@ -22,6 +22,7 @@
 | ------- |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -36,6 +37,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +62,7 @@
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Number Theory
 |  |
 | ------- |
@@ -105,6 +108,7 @@
 |  |
 | ------- |
 | [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
