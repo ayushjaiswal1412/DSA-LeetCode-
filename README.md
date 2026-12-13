@@ -16,6 +16,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0032-longest-valid-parentheses) |
+| [0062-unique-paths](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
@@ -64,6 +65,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0062-unique-paths) |
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
@@ -156,4 +158,8 @@
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0032-longest-valid-parentheses) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
