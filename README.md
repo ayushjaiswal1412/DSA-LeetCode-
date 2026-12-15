@@ -41,6 +41,7 @@
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
@@ -113,6 +114,7 @@
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Sorting
 |  |
@@ -131,10 +133,12 @@
 | [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0437-path-sum-iii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0437-path-sum-iii) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
