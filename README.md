@@ -137,6 +137,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0437-path-sum-iii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0437-path-sum-iii) |
@@ -144,6 +145,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
@@ -188,4 +190,16 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0416-partition-equal-subset-sum) |
+## Graph Theory
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
