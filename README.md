@@ -22,6 +22,7 @@
 | [0152-maximum-product-subarray](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0416-partition-equal-subset-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -39,6 +40,7 @@
 | [0152-maximum-product-subarray](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0300-longest-increasing-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0416-partition-equal-subset-sum) |
 | [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
@@ -178,4 +180,12 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0300-longest-increasing-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
