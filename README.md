@@ -53,6 +53,7 @@
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -202,4 +203,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
