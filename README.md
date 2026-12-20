@@ -16,6 +16,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0032-longest-valid-parentheses) |
+| [0045-jump-game-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0045-jump-game-ii) |
 | [0062-unique-paths](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
@@ -30,6 +31,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0045-jump-game-ii) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -37,6 +39,7 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0045-jump-game-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0045-jump-game-ii) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
