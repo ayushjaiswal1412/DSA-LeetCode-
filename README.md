@@ -9,6 +9,7 @@
 | [0072-edit-distance](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1844-replace-all-digits-with-characters) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
 ## Dynamic Programming
@@ -24,6 +25,7 @@
 | [0198-house-robber](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0300-longest-increasing-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0416-partition-equal-subset-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
