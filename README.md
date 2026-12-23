@@ -8,6 +8,7 @@
 | [0032-longest-valid-parentheses](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0032-longest-valid-parentheses) |
 | [0072-edit-distance](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0072-edit-distance) |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
+| [0763-partition-labels](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0763-partition-labels) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1844-replace-all-digits-with-characters) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -37,6 +38,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0045-jump-game-ii) |
+| [0763-partition-labels](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0763-partition-labels) |
 | [0860-lemonade-change](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0860-lemonade-change) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -69,6 +71,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
+| [0763-partition-labels](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0763-partition-labels) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
@@ -177,6 +180,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0005-longest-palindromic-substring) |
+| [0763-partition-labels](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0763-partition-labels) |
 ## Manacher
 |  |
 | ------- |
