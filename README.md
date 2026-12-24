@@ -92,6 +92,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0062-unique-paths) |
+| [0319-bulb-switcher](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0319-bulb-switcher) |
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
@@ -237,4 +238,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
