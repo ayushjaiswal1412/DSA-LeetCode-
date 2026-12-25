@@ -93,6 +93,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0062-unique-paths) |
 | [0319-bulb-switcher](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [1492-the-kth-factor-of-n](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
@@ -160,12 +161,14 @@
 | [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0437-path-sum-iii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0437-path-sum-iii) |
+| [0672-bulb-switcher-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
@@ -242,4 +245,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
