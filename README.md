@@ -15,6 +15,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -98,6 +99,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3115-maximum-prime-difference](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3115-maximum-prime-difference) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -128,6 +130,7 @@
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
