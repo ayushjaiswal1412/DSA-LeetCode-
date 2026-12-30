@@ -10,6 +10,7 @@
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0763-partition-labels](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0763-partition-labels) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2262-total-appeal-of-a-string) |
@@ -61,6 +62,7 @@
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
@@ -76,6 +78,7 @@
 | ------- |
 | [0139-word-break](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0139-word-break) |
 | [0763-partition-labels](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0763-partition-labels) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2301-match-substring-after-replacement) |
@@ -249,6 +252,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
