@@ -226,6 +226,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0207-course-schedule) |
+| [1791-find-center-of-star-graph](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
