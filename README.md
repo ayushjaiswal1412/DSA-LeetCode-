@@ -141,6 +141,7 @@
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0300-longest-increasing-subsequence) |
 | [0436-find-right-interval](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0436-find-right-interval) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -268,4 +269,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ayushjaiswal1412/DSA-LeetCode-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
